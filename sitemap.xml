@@ -5,7 +5,7 @@
   <url><loc>https://tantei-kensaku.jp/akita.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/aomori.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/changelog.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/data.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/ehime.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/fukui.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
@@ -73,6 +73,8 @@
   <url><loc>https://tantei-kensaku.jp/column/todokede-nashi-tantei-irai.html</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/column/wakaresaseya-uwaki-chosa-chigai.html</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/column/youtuber-uwaki-chosa-yarase.html</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/column/chiba-uwaki-chosa-tantei.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/column/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/fukuoka/column/fukuoka-isharyo-uwaki-shoko.html</loc><lastmod>2026-11-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/fukuoka/column/fukuoka-rikon-chotei-uwaki.html</loc><lastmod>2026-11-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/fukuoka/column/fukuoka-uwaki-chosa-tantei.html</loc><lastmod>2026-11-25</lastmod><priority>0.8</priority></url>
@@ -155,35 +157,35 @@
   <url><loc>https://tantei-kensaku.jp/aomori/hachinohe.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/aomori/hirosaki.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/aomori/oirase.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/abiko.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/chiba-chuo.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/chiba-hanamigawa.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/chiba-inage.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/chiba-midori.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/chiba-mihama.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/chiba-wakaba.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/choshi.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/funabashi.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/ichihara.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/ichikawa.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/isumi.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/kashiwa.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/kimitsu.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/kisarazu.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/matsudo.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/mobara.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/nagareyama.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/narashino.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/narita.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/noda.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/sakura.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/sanmu.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/shiroi.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/tako.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/togane.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/tomisato.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/yachiyo.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/chiba/yotsukaido.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/abiko.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/chiba-chuo.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/chiba-hanamigawa.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/chiba-inage.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/chiba-midori.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/chiba-mihama.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/chiba-wakaba.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/choshi.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/funabashi.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/ichihara.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/ichikawa.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/isumi.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/kashiwa.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/kimitsu.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/kisarazu.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/matsudo.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/mobara.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/nagareyama.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/narashino.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/narita.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/noda.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/sakura.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/sanmu.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/shiroi.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/tako.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/togane.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/tomisato.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/yachiyo.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/chiba/yotsukaido.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/ehime/imabari.html</loc><lastmod>2026-11-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/ehime/masaki.html</loc><lastmod>2026-11-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/ehime/matsuyama.html</loc><lastmod>2026-11-25</lastmod><priority>0.7</priority></url>
@@ -729,7 +731,7 @@
   <url><loc>https://tantei-kensaku.jp/tokyo/higashikurume.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/tokyo/higashimurayama.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/tokyo/higashiyamato.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/tokyo/hino.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/tokyo/hino.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/tokyo/itabashi.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/tokyo/katsushika.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/tokyo/kita.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
