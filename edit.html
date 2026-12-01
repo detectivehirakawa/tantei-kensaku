@@ -143,6 +143,7 @@
 <div class="note" id="targetNote"></div>
 <div class="form-card">
 <form id="f">
+<div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>この欄は空のままにしてください<input type="text" id="fgw" name="fgw" tabindex="-1" autocomplete="off"></label></div>
 
 <fieldset id="idBlock">
 <legend>掲載ページの特定</legend>
@@ -702,10 +703,7 @@
     if (selectedPhotos.length) {
       payload.photos = selectedPhotos.map(function(p){ return { data: p.data, name: p.name, mime: p.mime }; });
     }
-    fetch(GAS_URL, {
-      method: 'POST',
-      body: JSON.stringify(payload)
-    }).then(function(r){ return r.json(); }).then(function(j){
+    (window.FG ? FG.guard(payload) : Promise.resolve(payload)).then(function(p){ return fetch(GAS_URL, { method: 'POST', body: JSON.stringify(p) }); }).then(function(r){ return r.json(); }).then(function(j){
       if(j && j.ok){
         out.className = 'form-msg ok';
         out.textContent = j.applied ? '掲載ページに反映しました。表示が変わるまで数分かかることがあります。' : isEdit ? '編集内容を受け付けました。運営者が確認のうえ掲載ページに反映し、メールでお知らせします。' : 'お問い合わせを受け付けました。担当者よりご連絡いたします。';
@@ -726,6 +724,7 @@
 })();
 </script>
 <script>(function(){var l=document.getElementById('lineUrl');if(!l)return;l.addEventListener('change',function(){if(l.value.trim()){var c=document.querySelector('#contactMethods input[value="LINE"]');if(c)c.checked=true;}});})();</script>
+<script src="./form-guard.js?v=20261201a"></script>
 <script src="./new-reg.js?v=20261120b"></script>
 <script src="./disp-no.js?v=20261120a"></script>
 </body></html>
