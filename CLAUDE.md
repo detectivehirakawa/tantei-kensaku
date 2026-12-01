@@ -200,3 +200,11 @@ Apps Script「探偵ポータル問い合わせ受付」の Code.gs は、2026-1
 ## 種類別のサイトマップ（2026-11-28、運営者承認）
 - `make_sitemap.py` が sitemap.xml（全件・今までどおり）に加えて、同じ行を3つに分けた `sitemap-main.xml`（業者ページ以外）・`sitemap-biz-rich.xml`（掲載済み＋biz_web.json に紹介文がある業者）・`sitemap-biz.xml`（それ以外の業者）を書く。robots.txt に4つとも記載し、Search Console（sc-domain:tantei-kensaku.jp）にも送信済み。
 - sitemap.xml は GAS・delist.py・週次記録が読むので、分割後も全件のまま残す。種類ごとの登録率は Search Console の「ページ」でサイトマップを選ぶと見られる。
+
+## 掲載フォームの自動送信（スパム）対策（2026-12-01、GAS バージョン80・VERSION 2026-12-01a、運営者指示）
+- 12/1 に、でたらめな文字列の申込・編集・削除希望が6件届いた（承認・反映はなし。受付の自動返信が第三者のメールアドレスへ送られた）。
+- contact.html / edit.html は `form-guard.js` を読み込み、送信時に `FG.guard(payload)` が `hp`（人には見えない入力欄 #fgw）・`el`（開いてから送信までのミリ秒）・`rc`（reCAPTCHA v3 のトークン、action は contact）を足す。サイトキーは form-guard.js の先頭。
+- GAS の `botCheck_`（contactReply_ の先頭）が断る条件: hp に値がある／el が無い・3秒未満／お名前が英字だけ12文字以上かつ連絡先が0以外で始まる数字だけ／reCAPTCHA のトークンが無い・無効・スコア 0.3 未満（`RC_MIN_SCORE`）。断った送信はシート「自動送信ブロック」に理由つきで残し、「問い合わせ」シートにもメールにも出さない。
+- マイページにログインした本人の編集（mpToken が有効）は対象外。リンク確認フォーム（linkcheck.html）には入れていない。
+- reCAPTCHA の秘密キーは Script Properties の `RECAPTCHA_SECRET`（外すと reCAPTCHA の判定だけ止まり、ほかの3つは続く）。キーは Google Cloud のプロジェクト claude-google-api にある（月1万回の判定まで無料）。
+- フォームから mode:'contact' を送る箇所を増やすときは、必ず FG.guard を通すこと（通さないと el が無く、すべて断られる）。
