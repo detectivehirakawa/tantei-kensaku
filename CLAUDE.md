@@ -210,6 +210,6 @@ Apps Script「探偵ポータル問い合わせ受付」の Code.gs は、2026-1
 - フォームから mode:'contact' を送る箇所を増やすときは、必ず FG.guard を通すこと（通さないと el が無く、すべて断られる）。
 
 ## 全国調査業連盟（全調連）の加盟バッジ（2026-12-07、運営者指示）
-- `tantei-portal-tools/render_zenchoren.py` が `tantei-portal-data/zenchoren.json` の加盟業者に「全国調査業連盟加盟」（連盟の紋章 img/zenchoren-emblem.webp つき）を付ける：業者ページ（掲載済みはカード先頭、未掲載は `<!--biz-facts-->` の直前）、都道府県・市区町村一覧の行（同じ文言）、about.html の「全国調査業連盟の加盟表示」節、トップ検索欄のボタンと「全国調査業連盟加盟事業者様から探す」欄（#zcr-members・届出番号順）。`<!--zcr-->` / `<!--zcr-about-->` で囲み、何度実行しても同じ。
+- `tantei-portal-tools/render_zenchoren.py` が `tantei-portal-data/zenchoren.json` の加盟業者に「全国調査業連盟加盟」（連盟の紋章 img/zenchoren-emblem.webp つき）を付ける：業者ページ（掲載済みはカード先頭、未掲載は `<!--biz-facts-->` の直前）、都道府県・市区町村一覧の行（同じ文言）、about.html の「全国調査業連盟の加盟表示」節、トップ検索欄の「全国調査業連盟加盟事業者様から探す」ボタン（押すと検索欄の中に加盟事業者の一覧が開く・届出番号順。別枠の欄は運営者指示で削除）。`<!--zcr-->` / `<!--zcr-about-->` で囲み、何度実行しても同じ。
 - **表示だけで、検索・一覧の並び順は変えない**（運営者は全調連の監事。about.html とバッジの注記にその旨を明記）。加盟・脱退は zenchoren.json を直して push（listed-hero.yml が動く）。listed_all.sh にも入れてある。
 
