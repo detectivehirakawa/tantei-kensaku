@@ -16,7 +16,7 @@
   <url><loc>https://tantei-kensaku.jp/hiroshima.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/hokkaido.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/hyogo.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
   <url><loc>https://tantei-kensaku.jp/ishikawa.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/iwate.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -89,6 +89,8 @@
   <url><loc>https://tantei-kensaku.jp/hyogo/column/hyogo-rikon-chotei-uwaki.html</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/hyogo/column/hyogo-uwaki-chosa-tantei.html</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/hyogo/column/</loc><lastmod>2026-11-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/column/ibaraki-uwaki-chosa-tantei.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/column/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/kanagawa/column/</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/kanagawa/column/kanagawa-isharyo-uwaki-shoko.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/kanagawa/column/kanagawa-rikon-chotei-uwaki.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
@@ -338,34 +340,34 @@
   <url><loc>https://tantei-kensaku.jp/hyogo/tanbasasayama.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/hyogo/tatsuno.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/hyogo/toyoka.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/ami.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/chikusei.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/goka.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/hitachi.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/hitachinaka.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/hokota.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/ibaraki.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/inashiki.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/ishioka.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/itako.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/kamisu.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/kasama.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/kashima.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/kasumigaura.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/koga.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/mito.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/moriya.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/naka.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/omitama.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/ryugasaki.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/takahagi.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/tokai.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/toride.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/tsuchiura.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/tsukuba.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/tsukubamirai.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/ushiku.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/ibaraki/yuki.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/ami.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/chikusei.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/goka.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/hitachi.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/hitachinaka.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/hokota.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/ibaraki.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/inashiki.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/ishioka.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/itako.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/kamisu.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/kasama.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/kashima.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/kasumigaura.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/koga.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/mito.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/moriya.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/naka.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/omitama.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/ryugasaki.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/takahagi.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/tokai.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/toride.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/tsuchiura.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/tsukuba.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/tsukubamirai.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/ushiku.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/ibaraki/yuki.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/ishikawa/kanazawa.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/ishikawa/komatsu.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/ishikawa/nomi.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
