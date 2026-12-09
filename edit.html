@@ -334,7 +334,6 @@
 <dt>弁護士との連携</dt><dd id="pv_lawyer"></dd>
 <dt>所属団体</dt><dd id="pv_groups"></dd>
 <dt>受賞・資格・登録</dt><dd id="pv_awards"></dd>
-<dt>その他</dt><dd id="pvOther"></dd>
 </dl>
 </div>
 <p class="preview-note">※これは入力内容をもとにした簡易的なイメージです。実際の掲載ページはデザインが多少異なります。空欄の項目は掲載ページにも表示されません。</p>
@@ -647,7 +646,6 @@
     document.getElementById('pvRepName').textContent = val('repName') || '（未入力）';
     document.getElementById('pvDispName').textContent = val('dispName') || '（未入力）';
     PROFILE_FIELDS.forEach(function(kv){ document.getElementById('pv_' + kv[0]).textContent = val(kv[0]) || '（未入力）'; });
-    document.getElementById('pvOther').textContent = val('other') || '（未入力）';
     var photoBox = document.getElementById('pvPhoto');
     photoBox.innerHTML = selectedPhotos.map(function(p){ return '<img src="' + p.dataUrl + '" alt="">'; }).join('');
     var panel = document.getElementById('previewPanel');

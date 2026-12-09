@@ -280,7 +280,6 @@
 <dt>URL</dt><dd id="pvUrl"></dd>
 <dt>事務所の住所（掲載用・優先）</dt><dd id="pvOfficeAddress"></dd>
 <dt>代表者名</dt><dd id="pvRepName"></dd>
-<dt>その他</dt><dd id="pvOther"></dd>
 </dl>
 </div>
 <p class="preview-note">※これは入力内容をもとにした簡易的なイメージです。実際の掲載ページはデザインが多少異なります。空欄の項目は掲載ページにも表示されません。</p>
@@ -518,7 +517,6 @@
     document.getElementById('pvUrl').textContent = val('url') || '（未入力）';
     document.getElementById('pvOfficeAddress').textContent = val('officeAddress') || '（未入力）';
     document.getElementById('pvRepName').textContent = val('repName') || '（未入力）';
-    document.getElementById('pvOther').textContent = val('other') || '（未入力）';
     var photoBox = document.getElementById('pvPhoto');
     photoBox.innerHTML = selectedPhotos.map(function(p){ return '<img src="' + p.dataUrl + '" alt="">'; }).join('');
     var panel = document.getElementById('previewPanel');
