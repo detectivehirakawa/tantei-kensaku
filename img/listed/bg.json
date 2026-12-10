@@ -246,5 +246,9 @@
  "30240273": {
   "site": "https://www.tantei.or.jp/",
   "src": "https://www.tantei.or.jp/ta-img/1792037442.jpg"
+ },
+ "80120004": {
+  "site": "https://www.tokushima-tantei.jp/",
+  "src": "https://ros-cdn.s3.ap-northeast-1.amazonaws.com/hp/img/ros_keiyaku/24327/1-2_251229.png"
  }
 }
