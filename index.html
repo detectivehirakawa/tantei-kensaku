@@ -618,6 +618,8 @@ footer.t-foot a:hover{text-decoration:underline}
       return okPref && okQ && okT;
     });
     hits.sort(function(a,b){ return (a.m||0) - (b.m||0); });
+    /* リモート調査で探したときは、ラクーン探偵社(43230060)を一番上に（2026-12-11 運営の指示） */
+    if(typ === 'リモート調査'){ hits.sort(function(a,b){ return (b.i === '43230060') - (a.i === '43230060'); }); }
     hits = hits.slice(0, 200);
     countEl.textContent = typ ? hits.length + '件（「' + typ + '」に対応している事務所。掲載済みの事務所の登録内容と、当サイトがホームページで確認した内容から）' : hits.length + '件表示（最大200件）';
     results.innerHTML = hits.map(function(r){
