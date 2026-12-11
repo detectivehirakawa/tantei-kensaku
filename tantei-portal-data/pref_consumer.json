@@ -1,0 +1,381 @@
+{
+ "checked": "2026-12-11",
+ "prefs": {
+  "北海道": {
+   "name": "北海道立消費生活センター",
+   "city": "札幌市中央区",
+   "tel": "011-271-1022",
+   "hours": "平日9:00〜16:30（土日祝、年末年始休）",
+   "url": "https://www.do-syouhi-c.jp/",
+   "note": "国民生活センター一覧は050-7505-0999。センター公式サイト（道の相談窓口ページ pref.hokkaido.lg.jp/ks/ask/soudan.html からリンク）の相談専用電話011-271-1022を採用。道庁ドメインのページには番号の記載なし"
+  },
+  "青森県": {
+   "name": "青森県消費生活センター",
+   "city": "青森市",
+   "tel": "017-722-3343",
+   "hours": "平日 9時00分から17時30分まで／土・日・祝日 10時00分から16時00分まで（年末年始を除く）",
+   "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/shohi-center/shouhi20260122.html",
+   "note": "番号・時間は県の「生活全般・安全に関するご相談」ページ(pref.aomori.lg.jp/kenminno-koe/life_consultation.html)で確認"
+  },
+  "岩手県": {
+   "name": "岩手県立県民生活センター",
+   "city": "盛岡市",
+   "tel": "019-624-2209",
+   "hours": "平日:午前9時から午後5時30分／土曜日・日曜日:午前10時から午後4時（祝日・年末年始は休み）",
+   "url": "https://www.pref.iwate.jp/kurashikankyou/shouhiseikatsu/soudan/1004975.html",
+   "note": ""
+  },
+  "宮城県": {
+   "name": "宮城県消費生活センター",
+   "city": "仙台市青葉区",
+   "tel": "022-211-3123",
+   "hours": "平日午前9時から午後5時まで／土 午前9時から午後4時まで（祝日・振替休日・年末年始を除く）",
+   "url": "https://www.pref.miyagi.jp/soshiki/syoubun/syohiseikatsu-center-index.html",
+   "note": ""
+  },
+  "秋田県": {
+   "name": "秋田県生活センター",
+   "city": "秋田市",
+   "tel": "018-835-0999",
+   "hours": "月曜日~金曜日 午前9時~午後5時（祝日、年末年始はお休み）",
+   "url": "https://www.pref.akita.lg.jp/pages/archive/68657",
+   "note": ""
+  },
+  "山形県": {
+   "name": "山形県消費生活センター",
+   "city": "山形市",
+   "tel": "023-624-0999",
+   "hours": "月曜日~金曜日 午前9時から午後5時まで（年末年始、祝日を除く）",
+   "url": "https://www.pref.yamagata.jp/021006/kurashi/shohi/shouhiseikatsucenter/kencenter/index.html",
+   "note": ""
+  },
+  "福島県": {
+   "name": "福島県消費生活センター",
+   "city": "福島市",
+   "tel": "024-521-0999",
+   "hours": "月~金 午前9時~午後6時30分／原則毎月第4日曜日 午前9時~午後4時30分（祝日、年末年始を除く）",
+   "url": "https://www.pref.fukushima.lg.jp/sec/16005b/consultation.html",
+   "note": ""
+  },
+  "茨城県": {
+   "name": "茨城県消費生活センター",
+   "city": "水戸市",
+   "tel": "029-225-6445",
+   "hours": "平日9時から17時まで／日曜9時から16時まで（電話相談のみ）（土曜・祝日・振替休日・年末年始除く）",
+   "url": "https://www.pref.ibaraki.jp/soshiki/seikatsukankyo/syose/index.html",
+   "note": ""
+  },
+  "栃木県": {
+   "name": "栃木県消費生活センター",
+   "city": "宇都宮市",
+   "tel": "028-625-2227",
+   "hours": "月曜日~金曜日の午前9時~午後4時（祝日・年末年始は除く）",
+   "url": "https://www.pref.tochigi.lg.jp/c03/life/shouhi/seikatsu/center-gaiyou.html",
+   "note": ""
+  },
+  "群馬県": {
+   "name": "群馬県消費生活センター",
+   "city": "前橋市",
+   "tel": "027-223-3001",
+   "hours": "平日 9時から16時30分／土曜日 9時から12時・13時から16時30分（電話相談のみ）（日曜日、祝日、年末年始を除く）",
+   "url": "https://www.pref.gunma.jp/page/8392.html",
+   "note": ""
+  },
+  "埼玉県": {
+   "name": "埼玉県消費生活支援センター",
+   "city": "川口市",
+   "tel": "048-261-0999",
+   "hours": "9時00分から16時00分（月曜日から土曜日）（日曜日、祝日・休日、年末年始休業）",
+   "url": "https://www.pref.saitama.lg.jp/soshiki/b0304/index.html",
+   "note": ""
+  },
+  "千葉県": {
+   "name": "千葉県消費者センター",
+   "city": "船橋市",
+   "tel": "047-434-0999",
+   "hours": "月曜日から金曜日は午前9時から午後4時30分まで、土曜日は午後4時まで",
+   "url": "https://www.pref.chiba.lg.jp/customer/index.html",
+   "note": ""
+  },
+  "東京都": {
+   "name": "東京都消費生活総合センター",
+   "city": "新宿区",
+   "tel": "03-3235-1155",
+   "hours": "月曜日~土曜日 午前9時~午後5時（日曜日・祝日・年末年始は休み）",
+   "url": "https://www.shouhiseikatu.metro.tokyo.lg.jp/",
+   "note": "番号・時間は都のページ(shouhiseikatu.metro.tokyo.lg.jp/sodan/sodan_foreign.html、metro.tokyo.lg.jp/tosei/iken-sodan/sodan/kurashi)で確認"
+  },
+  "神奈川県": {
+   "name": "かながわ中央消費生活センター",
+   "city": "横浜市神奈川区",
+   "tel": "045-311-0999",
+   "hours": "月曜~金曜 9時30分~17時00分／土曜 9時30分~16時30分（日曜・祝日・年末年始休み）",
+   "url": "https://www.pref.kanagawa.jp/docs/r7b/cnt/f100356/",
+   "note": ""
+  },
+  "新潟県": {
+   "name": "新潟県消費生活センター",
+   "city": "新潟市中央区",
+   "tel": "025-285-4196",
+   "hours": "月~金曜日は9時から16時30分まで、土曜日は10時から16時まで",
+   "url": "https://www.pref.niigata.lg.jp/site/shohiseikatsu/",
+   "note": ""
+  },
+  "富山県": {
+   "name": "富山県消費生活センター",
+   "city": "富山市",
+   "tel": "076-432-9233",
+   "hours": "8時30分~17時（火曜日は19時まで延長相談）（土・日・祝日・年末年始休み）",
+   "url": "https://www.pref.toyama.jp/1731/kurashi/seikatsu/shouhiseikatsu/1731/annai.html",
+   "note": ""
+  },
+  "石川県": {
+   "name": "石川県消費生活支援センター",
+   "city": "金沢市",
+   "tel": "076-255-2120",
+   "hours": "月曜日から金曜日 9時から17時、土曜日 9時から12時30分",
+   "url": "https://www.pref.ishikawa.lg.jp/shohicenter/index.html",
+   "note": ""
+  },
+  "福井県": {
+   "name": "福井県消費生活センター",
+   "city": "福井市",
+   "tel": "0776-22-1102",
+   "hours": "午前9時~午後5時",
+   "url": "https://www.pref.fukui.lg.jp/doc/shohic/",
+   "note": "公式ページの受付時間に曜日の記載なし"
+  },
+  "山梨県": {
+   "name": "山梨県県民生活センター",
+   "city": "甲府市",
+   "tel": "055-235-8455",
+   "hours": "平日午前8時30分~午後5時（受付は午後4時30分まで）",
+   "url": "https://www.pref.yamanashi.jp/kenminskt-c/index.html",
+   "note": ""
+  },
+  "長野県": {
+   "name": "長野県消費生活センター",
+   "city": "松本市",
+   "tel": "0263-40-3660",
+   "hours": "平日8時30分~17時",
+   "url": "https://www.pref.nagano.lg.jp/kurashi/sodan/index.html",
+   "note": "番号・時間は県の「各種相談窓口一覧」で確認"
+  },
+  "岐阜県": {
+   "name": "岐阜県県民生活相談センター",
+   "city": "岐阜市",
+   "tel": "058-277-1003",
+   "hours": "月曜日から金曜日8時30分から17時／土曜日9時から17時（電話相談のみ）",
+   "url": "https://www.pref.gifu.lg.jp/soshiki/21605/",
+   "note": ""
+  },
+  "静岡県": {
+   "name": "静岡県中部県民生活センター",
+   "city": "静岡市駿河区",
+   "tel": "054-202-6006",
+   "hours": "月曜日~金曜日 9時~16時（祝日、年末・年始を除く）",
+   "url": "https://www.pref.shizuoka.jp/kurashikankyo/shohiseikatsu/seikatsucenter/1058971.html",
+   "note": "県は東部(沼津市 055-952-2299)・中部・西部(浜松市 053-452-2299)の県民生活センターを並列で設置し、中心1か所の指定なし。県庁所在地にある中部を採用"
+  },
+  "愛知県": {
+   "name": "愛知県消費生活総合センター",
+   "city": "名古屋市中区",
+   "tel": "052-962-0999",
+   "hours": null,
+   "url": "https://www.pref.aichi.jp/kenmin/shohiseikatsu/",
+   "note": "県サイトが自動取得を拒否(403)のため本文は直接読めず、県ページの検索抜粋と国民生活センター一覧で確認。時間は掲載前に要目視確認"
+  },
+  "三重県": {
+   "name": "三重県消費生活センター",
+   "city": "津市",
+   "tel": "059-228-2212",
+   "hours": "平日 9時~12時・13時~16時",
+   "url": "https://www.pref.mie.lg.jp/shouhi/hp/index.htm",
+   "note": ""
+  },
+  "滋賀県": {
+   "name": "滋賀県消費生活センター",
+   "city": "彦根市",
+   "tel": "0749-23-0999",
+   "hours": "月曜日から金曜日 9時15分から16時（祝日・年末年始を除く）",
+   "url": "https://www.pref.shiga.lg.jp/shohi/index.html",
+   "note": ""
+  },
+  "京都府": {
+   "name": "京都府消費生活安全センター",
+   "city": "京都市南区",
+   "tel": "075-671-0004",
+   "hours": "平日午前9時~午後4時",
+   "url": "https://www.pref.kyoto.jp/shohise/",
+   "note": ""
+  },
+  "大阪府": {
+   "name": "大阪府消費生活センター",
+   "city": "大阪市住之江区",
+   "tel": "06-6616-0888",
+   "hours": "午前9時から午後5時（土・日・祝日、年末年始は休み）",
+   "url": "https://www.pref.osaka.lg.jp/o070120/shouhi/center/index.html",
+   "note": ""
+  },
+  "兵庫県": {
+   "name": "兵庫県立消費生活総合センター",
+   "city": "神戸市中央区",
+   "tel": "078-303-0999",
+   "hours": "月曜日~金曜日 9:00~16:30（土・日・祝日、年末年始休館）",
+   "url": "https://web.pref.hyogo.lg.jp/kf13/shohiseikatsu/madoguchi/kenmadoguchi.html",
+   "note": "センター公式サイトは https://www.seiken.server-shared.com/"
+  },
+  "奈良県": {
+   "name": "奈良県県民くらし相談センター 消費生活相談課",
+   "city": "奈良市",
+   "tel": "0742-81-9996",
+   "hours": "9時00分~12時30分、13時30分~16時30分（年末年始・土・日曜・祝祭日を除く）",
+   "url": "https://www.pref.nara.lg.jp/syouhiseikatsucenter/1005.html",
+   "note": "旧称は奈良県消費生活センター"
+  },
+  "和歌山県": {
+   "name": "和歌山県消費生活センター",
+   "city": "和歌山市",
+   "tel": "073-433-1551",
+   "hours": "月曜日から金曜日 午前9時から午後5時（祝日、年末年始は除く）／土曜日・日曜日 午前10時から午後4時（電話のみ・年末年始は除く）",
+   "url": "https://www.pref.wakayama.lg.jp/faq/mg_list/consult_h.html",
+   "note": "センター公式サイトは https://www.wcac.jp/"
+  },
+  "鳥取県": {
+   "name": "鳥取県消費生活センター（西部消費生活相談室）",
+   "city": "米子市",
+   "tel": "0859-34-2648",
+   "hours": "毎日 午前8時30分から午後5時まで（祝日、年末年始は除く）",
+   "url": "https://www.pref.tottori.lg.jp/shohiseikatsu/",
+   "note": "センター本体は米子市（事務 0859-34-2765）。相談室は東部(鳥取市 0857-26-7605・平日)、中部(倉吉市 0858-22-3000)もあり"
+  },
+  "島根県": {
+   "name": "島根県消費者センター",
+   "city": "松江市",
+   "tel": "0852-32-5916",
+   "hours": "日曜~金曜 8:30~17:00（休日・年末年始を除く）（日曜日は12:00~13:00を除く）",
+   "url": "https://www.pref.shimane.lg.jp/life/syoku/shohi/center/",
+   "note": ""
+  },
+  "岡山県": {
+   "name": "岡山県消費生活センター",
+   "city": "岡山市北区",
+   "tel": "086-226-0999",
+   "hours": "火曜日から日曜日 9時から16時30分（祝日、年末年始は除く）",
+   "url": "https://www.pref.okayama.jp/site/syohi/guide-index.html",
+   "note": "月曜は津山分室 0868-23-1247（月~金）で受付"
+  },
+  "広島県": {
+   "name": "広島県消費生活センター",
+   "city": "広島市中区",
+   "tel": "082-223-6111",
+   "hours": "9時~17時（土曜日、日曜日、祝日、年末年始休所）",
+   "url": "https://www.pref.hiroshima.lg.jp/site/syouhiseikatsucenter/center.html",
+   "note": ""
+  },
+  "山口県": {
+   "name": "山口県消費生活センター",
+   "city": "山口市",
+   "tel": "083-924-0999",
+   "hours": "月曜~金曜、8時30分~17時00分（土曜日・日曜日・祝日・12/29~翌年1/3はお休み）",
+   "url": "https://www.pref.yamaguchi.lg.jp/site/shohi-center-top/270108.html",
+   "note": ""
+  },
+  "徳島県": {
+   "name": "徳島県消費者情報センター",
+   "city": "徳島市",
+   "tel": "088-623-0110",
+   "hours": null,
+   "url": "https://www.pref.tokushima.lg.jp/shohi/",
+   "note": "トップの「令和7年10月1日から」のお知らせの電話相談時間を採用。センター概要ページは旧時間(平日9:00~18:00)のまま。相談・お問い合わせ共通の番号"
+  },
+  "香川県": {
+   "name": "香川県消費生活センター",
+   "city": "高松市",
+   "tel": "087-833-0999",
+   "hours": "平日8時30分~17時（祝日、年末年始を除く）",
+   "url": "https://www.pref.kagawa.lg.jp/kurashi/shohiseikatsu/kfvn.html",
+   "note": ""
+  },
+  "愛媛県": {
+   "name": "愛媛県消費生活センター",
+   "city": "松山市",
+   "tel": "089-925-3700",
+   "hours": "月曜日、火曜日、木曜日、金曜日は午前9時~午後5時／水曜日は午前9時~午後7時（祝日・年末年始を除く）",
+   "url": "https://www.pref.ehime.jp/site/ecc/10366.html",
+   "note": ""
+  },
+  "高知県": {
+   "name": "高知県立消費生活センター",
+   "city": "高知市",
+   "tel": "088-824-0999",
+   "hours": "日~金曜日 9:00~16:45",
+   "url": "https://www.pref.kochi.lg.jp/soshiki/140000/141602/",
+   "note": ""
+  },
+  "福岡県": {
+   "name": "福岡県消費生活センター",
+   "city": "福岡市博多区",
+   "tel": "092-632-0999",
+   "hours": "月曜日から金曜日は午前9時から午後4時30分まで（電話・来所相談）、日曜日も午前10時から午後4時まで（電話相談のみ）",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/shouhiseikatsu.html",
+   "note": ""
+  },
+  "佐賀県": {
+   "name": "佐賀県消費生活センター",
+   "city": "佐賀市",
+   "tel": "0952-24-0999",
+   "hours": "毎日9時~17時（12月29日~1月3日を除く）※16時30分までに電話",
+   "url": "https://www.pref.saga.lg.jp/kiji00310348/index.html",
+   "note": ""
+  },
+  "長崎県": {
+   "name": "長崎県消費生活センター",
+   "city": "長崎市",
+   "tel": "095-824-0999",
+   "hours": "月~金 9:00~12:00/13:00~17:00（土・日・祝日を除く）",
+   "url": "https://www.pref.nagasaki.jp/bunrui/kurashi-kankyo/shouhiseikatsu/shohishakeihatsu/shouhi-seikatu/https-www-nagasaki-shouhi-jp-index-html/",
+   "note": ""
+  },
+  "熊本県": {
+   "name": "熊本県消費生活センター",
+   "city": "熊本市中央区",
+   "tel": "096-383-0999",
+   "hours": "平日の午前9時から午後5時まで",
+   "url": "https://www.pref.kumamoto.jp/soshiki/55/",
+   "note": "番号・時間は県の注意喚起ページ(pref.kumamoto.jp/soshiki/55/216657.html)で確認"
+  },
+  "大分県": {
+   "name": "大分県消費生活センター（大分県消費生活・男女共同参画プラザ「アイネス」内）",
+   "city": "大分市",
+   "tel": "097-534-0999",
+   "hours": "月~金曜日 9時00分~17時30分",
+   "url": "https://www.pref.oita.jp/soshiki/13040/soudan.html",
+   "note": ""
+  },
+  "宮崎県": {
+   "name": "宮崎県消費生活センター",
+   "city": "宮崎市",
+   "tel": "0985-25-0999",
+   "hours": "月曜日から金曜日（祝日・年末年始を除く）の午前9時から午後4時30分まで",
+   "url": "https://www.pref.miyazaki.lg.jp/shouhi/soudantel/indx.html",
+   "note": ""
+  },
+  "鹿児島県": {
+   "name": "鹿児島県消費生活センター",
+   "city": "鹿児島市",
+   "tel": "099-224-0999",
+   "hours": "月~金曜日 午前9時~午後5時／土曜日 午前10時~午後4時（いずれも正午~午後1時を除く）（日曜日・祝日・年末年始は休み）",
+   "url": "https://www.pref.kagoshima.jp/ab22/kurashi-kankyo/syohi/madoguchi/shohi-center.html",
+   "note": ""
+  },
+  "沖縄県": {
+   "name": "沖縄県消費生活センター",
+   "city": "那覇市",
+   "tel": "098-863-9214",
+   "hours": "月曜日~金曜日 午前9時~午後12時、午後1時~午後4時（土日、祝祭日、年末年始は休み）",
+   "url": "https://www.pref.okinawa.lg.jp/kurashikankyou/shohi/1017865/1030884/1003903.html",
+   "note": ""
+  }
+ }
+}

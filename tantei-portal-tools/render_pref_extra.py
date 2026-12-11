@@ -9,6 +9,8 @@
   3. 届出をした時期
   4. 管轄の家庭裁判所
   5. よくある質問（画面と FAQPage）
+  6. 離婚件数・離婚率（pref_divorce.json：厚生労働省 人口動態統計。2026-12-11 追加）
+  7. 探偵とのトラブルの相談先＝都道府県の消費生活センター（pref_consumer.json。2026-12-11 追加）
 <!--pref-extra-->〜<!--/pref-extra--> の間を毎回作り直すので、何度実行しても同じ結果になる。
 """
 import json
@@ -62,6 +64,8 @@ def build(slug):
     rows = load(os.path.join(ROOT, "all.json"))
     pop = load(os.path.join(DATA, "pref_population.json"))
     courts = load(os.path.join(DATA, "family_courts.json")).get(slug)
+    dv_all = load(os.path.join(DATA, "pref_divorce.json")) if os.path.exists(os.path.join(DATA, "pref_divorce.json")) else None
+    cs_all = load(os.path.join(DATA, "pref_consumer.json")) if os.path.exists(os.path.join(DATA, "pref_consumer.json")) else None
     mine = [r for r in rows if r["s"] == slug]
     if not mine:
         return None
@@ -109,6 +113,21 @@ def build(slug):
     for k, v in groups:
         h.append(bar(k, v, top))
     h.append('<p class="px-note">届出の年が古いほど良いというわけではありません。移転や法人化で届出をし直した事務所もあります。2026年は5月31日までの数です。</p>')
+    dv = (dv_all or {}).get("prefs", {}).get(pref)
+    if dv and dv.get("count") and dv.get("rate") is not None:
+        rates = {k: v["rate"] for k, v in dv_all["prefs"].items() if v and v.get("rate") is not None}
+        drank = sorted(rates, key=lambda k: -rates[k]).index(pref) + 1
+        nat = dv_all["national"]["rate"]
+        cmp_ = "高い" if dv["rate"] > nat else ("同じ" if dv["rate"] == nat else "低い")
+        yr = dv_all["year"]
+        h.append(f'<h3>{pref}の離婚件数と離婚率</h3>')
+        h.append(f'<p>{yr}年に{pref}で届け出られた離婚は<b>{dv["count"]:,}件</b>で、人口千人あたりの離婚率は<b>{dv["rate"]:.2f}</b>です。'
+                 f'全国の離婚率（{nat:.2f}）より{cmp_}水準で、47都道府県のなかで{drank}番目に高い率です。</p>')
+        h.append('<div class="px-kpi">'
+                 f'<div><small>離婚件数（{yr}年）</small><b>{dv["count"]:,}件</b></div><div><small>離婚率（人口千対）</small><b>{dv["rate"]:.2f}</b></div>'
+                 f'<div><small>離婚率の順位</small><b>{drank}位</b></div></div>')
+        h.append(f'<p class="px-note">出典：<a href="{esc(dv_all["source_url"])}" target="_blank" rel="noopener">{esc(dv_all["source_title"])}</a>（{esc(dv_all.get("kind", ""))}）。'
+                 '離婚の理由は、この統計には含まれていません。</p>')
     faq = [
         (f'{pref}に探偵事務所は何件ありますか？',
          f'{pref}公安委員会に探偵業の届出をしている探偵事務所・興信所は{n:,}件です（令和8年5月31日時点）。全国{total:,}件のうち{n * 100 / total:.1f}%で、47都道府県のなかで{rk}多い数です。'),
@@ -133,6 +152,22 @@ def build(slug):
             h.append('<div class="cx-court">' + "<br>".join(lines[:8]) + '</div>')
             h.append('<p>浮気の証拠をもとに離婚調停などを申し立てるときの窓口です。調停は原則として<b>相手方の住所地</b>を管轄する家庭裁判所に申し立てます。'
                      f'管轄は<a href="{esc(courts.get("source", "https://www.courts.go.jp/"))}" target="_blank" rel="noopener">裁判所のサイト</a>で確かめられます。</p>')
+    cs = (cs_all or {}).get("prefs", {}).get(pref)
+    if cs and cs.get("name") and cs.get("tel"):
+        hours = f'（{esc(cs["hours"])}）' if cs.get("hours") else ""
+        name_html = f'<a href="{esc(cs["url"])}" target="_blank" rel="noopener">{esc(cs["name"])}</a>' if cs.get("url") else esc(cs["name"])
+        h.append(f'<h3>{pref}で探偵とトラブルになったときの相談先</h3>')
+        h.append(f'<div class="cx-court"><b>{name_html}</b>' + (f'（{esc(cs["city"])}）' if cs.get("city") else "")
+                 + f'<br>相談電話 <a href="tel:{re.sub(r"[^0-9]", "", cs["tel"])}">{esc(cs["tel"])}</a>{hours}</div>')
+        h.append('<p>探偵業者との契約や料金のトラブルは、都道府県の消費生活センターに相談できます。全国共通の<b>消費者ホットライン188</b>からも、近くの窓口につながります。'
+                 '探偵業法では、契約の前に重要事項を書面で説明すること、契約したら契約内容の書面を渡すことが、探偵業者に義務づけられています（第8条）。'
+                 '書面を受け取らないまま契約しないようにしましょう。</p>')
+        faq.append((f'{pref}で探偵とトラブルになったら、どこに相談できますか？',
+                    f'契約や料金のトラブルは、{cs["name"]}（相談電話 {cs["tel"]}）に相談できます。消費者ホットライン188に電話すると、近くの消費生活センターにつながります。'
+                    '身の危険を感じるときは、すぐに警察（110番）へ連絡してください。'))
+    if dv and dv.get("count") and dv.get("rate") is not None:
+        faq.append((f'{pref}の離婚件数はどのくらいですか？',
+                    f'厚生労働省の人口動態統計（{dv_all["year"]}年）では、{pref}の離婚件数は{dv["count"]:,}件、人口千人あたりの離婚率は{dv["rate"]:.2f}です（全国は{dv_all["national"]["rate"]:.2f}）。'))
     h.append(f'<h3>{pref}の探偵事務所についてよくある質問</h3>')
     for q, a in faq:
         h.append(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>')
