@@ -58,6 +58,7 @@ jobs:
           python tantei-portal-tools/render_display_no.py
           python tantei-portal-tools/render_kanri_no.py
           python tantei-portal-tools/render_media_link.py
+          python tantei-portal-tools/render_norepro.py
           python tantei-portal-tools/render_llmo.py
           python tantei-portal-tools/render_city_extra.py
           python tantei-portal-tools/render_pref_extra.py
