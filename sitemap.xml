@@ -98,6 +98,8 @@
   <url><loc>https://tantei-kensaku.jp/kanagawa/column/kanagawa-isharyo-uwaki-shoko.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/kanagawa/column/kanagawa-rikon-chotei-uwaki.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/kanagawa/column/kanagawa-uwaki-chosa-tantei.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/column/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/column/kyoto-uwaki-chosa-tantei.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/oita/column/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/oita/column/oita-daigakumae-uwaki-chosa.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
   <url><loc>https://tantei-kensaku.jp/oita/column/oita-isharyo-uwaki-shoko.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
@@ -460,23 +462,23 @@
   <url><loc>https://tantei-kensaku.jp/kumamoto/mifune.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/kumamoto/uto.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/kumamoto/yatsushiro.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/fukuchiyama.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/joyo.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kameoka.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kizugawa.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-fushimi.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-higashiyama.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-kamigyo.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-kita.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-minami.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-nakagyo.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-nishikyo.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-sakyo.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-shimogyo.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-ukyo.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-yamashina.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/uji.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/yawata.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/fukuchiyama.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/joyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kameoka.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kizugawa.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-fushimi.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-higashiyama.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-kamigyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-kita.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-minami.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-nakagyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-nishikyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-sakyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-shimogyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-ukyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-yamashina.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/uji.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/yawata.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/mie/iga.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/mie/inabe.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/mie/ise.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
