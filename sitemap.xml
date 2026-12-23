@@ -25,7 +25,7 @@
   <url><loc>https://tantei-kensaku.jp/kanagawa.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/kochi.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/kumamoto.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/map.html</loc><lastmod>2026-11-17</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/media.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
   <url><loc>https://tantei-kensaku.jp/mie.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
@@ -477,7 +477,7 @@
   <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-nishikyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-sakyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-shimogyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
-  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-ukyo.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-ukyo.html</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/kyoto/kyoto-yamashina.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/kyoto/uji.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://tantei-kensaku.jp/kyoto/yawata.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
@@ -5678,11 +5678,11 @@
   <url><loc>https://tantei-kensaku.jp/biz/61150024.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61160002.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61160004.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://tantei-kensaku.jp/biz/61160005.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tantei-kensaku.jp/biz/61160005.html</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61160006.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61160010.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61160013.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://tantei-kensaku.jp/biz/61160014.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tantei-kensaku.jp/biz/61160014.html</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61160015.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61160017.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61170003.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
@@ -5690,7 +5690,7 @@
   <url><loc>https://tantei-kensaku.jp/biz/61170006.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61170009.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61170010.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://tantei-kensaku.jp/biz/61170013.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tantei-kensaku.jp/biz/61170013.html</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61170015.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61180006.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61180009.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
@@ -5701,21 +5701,21 @@
   <url><loc>https://tantei-kensaku.jp/biz/61190001.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61190013.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61190016.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://tantei-kensaku.jp/biz/61200003.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tantei-kensaku.jp/biz/61200003.html</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61200007.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61200013.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61200015.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61210003.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61210010.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61210013.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://tantei-kensaku.jp/biz/61210014.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tantei-kensaku.jp/biz/61210014.html</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61210019.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61210020.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61220001.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61220002.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61220005.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61220008.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://tantei-kensaku.jp/biz/61220012.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tantei-kensaku.jp/biz/61220012.html</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61220014.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61220015.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61220019.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
@@ -5739,7 +5739,7 @@
   <url><loc>https://tantei-kensaku.jp/biz/61240010.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61240011.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61240012.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://tantei-kensaku.jp/biz/61240013.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tantei-kensaku.jp/biz/61240013.html</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61240014.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61240015.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61240016.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
@@ -5751,12 +5751,12 @@
   <url><loc>https://tantei-kensaku.jp/biz/61250004.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61250005.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61250007.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://tantei-kensaku.jp/biz/61250008.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tantei-kensaku.jp/biz/61250008.html</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61250010.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61250011.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61250012.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61250013.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://tantei-kensaku.jp/biz/61250014.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tantei-kensaku.jp/biz/61250014.html</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61250017.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61250018.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://tantei-kensaku.jp/biz/61250019.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
