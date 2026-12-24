@@ -113,6 +113,21 @@ def build(slug):
     for k, v in groups:
         h.append(bar(k, v, top))
     h.append('<p class="px-note">届出の年が古いほど良いというわけではありません。移転や法人化で届出をし直した事務所もあります。2026年は5月31日までの数です。</p>')
+    # 事務所名に使われている言葉（2026-12-24 追加。all.json の表示名を数えるだけ）
+    words = [("探偵", ("探偵",)), ("興信所", ("興信所",)), ("リサーチ", ("リサーチ",)), ("調査", ("調査",)), ("便利屋", ("便利屋",)), ("行政書士", ("行政書士",))]
+    wc = [(lab, sum(1 for r in mine if any(k in r["n"] for k in ks)), sum(1 for r in rows if any(k in r["n"] for k in ks))) for lab, ks in words]
+    shown = [(lab, a, b) for lab, a, b in wc if a > 0]
+    if shown and n >= 5:
+        tan, kou = wc[0], wc[1]
+        cmp2 = "高い" if tan[1] * total > tan[2] * n else ("同じ" if tan[1] * total == tan[2] * n else "低い")
+        h.append(f'<h3>{pref}の事務所名に多い言葉</h3>')
+        h.append(f'<p>{pref}の届出業者{n:,}件のうち、名前に<b>「探偵」が入る事務所は{tan[1]:,}件（{tan[1] * 100 / n:.1f}%）</b>です。全国では{tan[2] * 100 / total:.1f}%なので、全国より{cmp2}割合です。'
+                 + (f'「興信所」が入る事務所は{kou[1]:,}件（{kou[1] * 100 / n:.1f}%）です。' if kou[1] else f'「興信所」が入る事務所は{pref}にはありません。')
+                 + '探偵と興信所は呼び方の違いで、どちらも同じ探偵業の届出をしています。</p>')
+        top = max(a for _, a, _ in shown)
+        for lab, a, _ in shown:
+            h.append(bar(f'「{lab}」が入る', a, top))
+        h.append('<p class="px-note">届出の名前（屋号）に入っている言葉を数えたものです。1つの名前に2つ以上の言葉が入る場合は、それぞれに数えています。名前だけでは調査の内容は決まりません。</p>')
     dv = (dv_all or {}).get("prefs", {}).get(pref)
     if dv and dv.get("count") and dv.get("rate") is not None:
         rates = {k: v["rate"] for k, v in dv_all["prefs"].items() if v and v.get("rate") is not None}
