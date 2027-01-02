@@ -92,6 +92,10 @@ def main():
             day, changed = today, changed + 1
         new_state[url] = [day, h]
         lines.append(f"  <url><loc>{url}</loc><lastmod>{day}</lastmod><priority>{pr}</priority></url>")
+    # 2027-01-02（運営者指示）: 紹介文のない業者ページはサイトマップに載せない（ページ・index はそのまま）。
+    # lastmod の記録（sitemap_lastmod.json）は全ページ分を残す。
+    thin = thin_urls([ln.split("<loc>", 1)[1].split("</loc>", 1)[0] for ln in lines])
+    lines = [ln for ln in lines if ln.split("<loc>", 1)[1].split("</loc>", 1)[0] not in thin]
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
            + "\n".join(lines) + "\n</urlset>\n")
     out = os.path.join(PUB, "sitemap.xml")
@@ -103,17 +107,22 @@ def main():
     if not os.path.exists(STATE) or read(STATE) != st:
         with open(STATE, "w", encoding="utf-8", newline="\n") as f:
             f.write(st)
-    print(f"sitemap.xml: {len(lines)} URL / 中身が変わった・新しいページ {changed} 件（lastmod={today}）")
+    print(f"sitemap.xml: {len(lines)} URL（紹介文のない業者ページ {len(thin)} 件は載せない） / 中身が変わった・新しいページ {changed} 件（lastmod={today}）")
     write_groups(lines)
 
 
-# 種類別のサイトマップ（2026-11-28、運営者承認）。sitemap.xml は GAS・delist.py・週次記録などが読むので全件のまま残し、
-# 同じ行を3つに分けたものを別に出す。Search Console で種類ごとの登録率を見るためと、中身のあるページを先に見てもらうため。
+# 種類別のサイトマップ（2026-11-28、運営者承認。2027-01-02 に紹介文のない業者ページを外した）。
+#   sitemap.xml          … 下の2つを合わせたもの
 #   sitemap-main.xml     … トップ・一覧・地図・コラム・市区町村など業者ページ以外
 #   sitemap-biz-rich.xml … 業者ページのうち、掲載済み（all.json の m=0）か、ホームページで確認した紹介文がある（biz_web.json の summary）もの
-#   sitemap-biz.xml      … それ以外の業者ページ
-# 振り分けが変わっても各ページの URL・lastmod は sitemap.xml と同じ。robots.txt にも4つとも書いてある。
-GROUPS = ("sitemap-main.xml", "sitemap-biz-rich.xml", "sitemap-biz.xml")
+# それ以外の業者ページ（旧 sitemap-biz.xml）はどのサイトマップにも載せない。ファイルが残っていたら消す。
+GROUPS = ("sitemap-main.xml", "sitemap-biz-rich.xml")
+
+
+def thin_urls(urls):
+    rich = rich_ids()
+    biz = SITE_URL + "biz/"
+    return {u for u in urls if u.startswith(biz) and u[len(biz):-5] not in rich}
 
 
 def rich_ids():
@@ -140,8 +149,6 @@ def write_groups(lines):
             buckets["sitemap-main.xml"].append(ln)
         elif url[len(biz):-5] in rich:
             buckets["sitemap-biz-rich.xml"].append(ln)
-        else:
-            buckets["sitemap-biz.xml"].append(ln)
     for g, ls in buckets.items():
         xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                + "\n".join(ls) + "\n</urlset>\n")
@@ -150,6 +157,9 @@ def write_groups(lines):
             with open(out, "w", encoding="utf-8", newline="\n") as f:
                 f.write(xml)
         print(f"{g}: {len(ls)} URL")
+    gone = os.path.join(PUB, "sitemap-biz.xml")
+    if os.path.exists(gone):
+        os.remove(gone)
 
 
 if __name__ == "__main__":
