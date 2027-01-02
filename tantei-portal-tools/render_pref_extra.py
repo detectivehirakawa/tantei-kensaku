@@ -11,6 +11,8 @@
   5. よくある質問（画面と FAQPage）
   6. 離婚件数・離婚率（pref_divorce.json：厚生労働省 人口動態統計。2026-12-11 追加）
   7. 探偵とのトラブルの相談先＝都道府県の消費生活センター（pref_consumer.json。2026-12-11 追加）
+  8. 当サイトに掲載している探偵事務所の紹介（biz_extra.json の事務所みずからの記入。2027-01-03 追加）
+  9. 扱う調査の種類の件数（biz_web.json＝ホームページで確認できた事務所の集計。事務所名は出さない。2027-01-03 追加）
 <!--pref-extra-->〜<!--/pref-extra--> の間を毎回作り直すので、何度実行しても同じ結果になる。
 """
 import json
@@ -97,6 +99,42 @@ def build(slug):
              f'<div><small>届出業者数</small><b>{n:,}件</b></div><div><small>全国での順位</small><b>{rank}位</b></div>'
              f'<div><small>人口10万人あたり</small><b>{ratio[pref]:.2f}件</b></div><div><small>人口あたりの順位</small><b>{rrank}位</b></div>'
              f'<div><small>当サイトに掲載済み</small><b>{listed}件</b></div></div>')
+    # 8. 掲載している事務所の紹介（事務所みずからの記入だけを使う）
+    ex = load(os.path.join(DATA, "biz_extra.json")) if os.path.exists(os.path.join(DATA, "biz_extra.json")) else {}
+    lst = [(r, ex.get(r["i"]) or {}) for r in mine if r.get("m") == 0]
+    if lst:
+        h.append(f'<h3>{pref}で当サイトに掲載している探偵事務所</h3>')
+        h.append(f'<p>{pref}の届出業者{n:,}件のうち、事務所みずから調査の内容・料金・対応エリアを記入して掲載しているのは<b>{len(lst)}件</b>です。'
+                 '事務所名を押すと、料金や相談方法までくわしく見られます。</p>')
+        for r, e in lst:
+            nm = (e.get("dispName") or r["n"]).strip()
+            cn = city_name(r["c"]) if r.get("c") else None
+            catch = re.sub(r"\s+", " ", (e.get("catch") or "")).strip()
+            if len(catch) > 120:
+                catch = catch[:118] + "…"
+            meta = []
+            ty = [t for t in (e.get("types") or []) if isinstance(t, str) and len(t) <= 16][:5]
+            if ty:
+                meta.append("調査の種類：" + "・".join(ty))
+            ar = re.sub(r"\s+", " ", (e.get("area") or "")).strip()
+            if ar:
+                meta.append("対応エリア：" + (ar if len(ar) <= 40 else ar[:38] + "…"))
+            h.append(f'<div class="cx-court"><b><a href="./biz/{r["i"]}.html">{esc(nm)}</a></b>' + (f'（{esc(cn)}）' if cn else "")
+                     + (f'<br>{esc(catch)}' if catch else "")
+                     + (f'<br><span class="px-note">{esc(" ／ ".join(meta))}</span>' if meta else "") + '</div>')
+    # 9. 扱う調査の種類（ホームページで確認できた事務所の集計）
+    web = load(os.path.join(DATA, "biz_web.json")) if os.path.exists(os.path.join(DATA, "biz_web.json")) else {}
+    wt = [web[r["i"]]["types"] for r in mine if isinstance(web.get(r["i"]), dict) and web[r["i"]].get("types")]
+    tc = Counter(t for ts in wt for t in set(ts)).most_common(7)
+    if len(wt) >= 5 and tc:
+        h.append(f'<h3>{pref}の探偵事務所が扱う調査の種類</h3>')
+        h.append(f'<p>{pref}の届出業者のうち、ホームページで調査の内容を確認できた{len(wt):,}件について、扱っている調査の種類を数えました。'
+                 f'いちばん多いのは<b>「{esc(tc[0][0])}」の{tc[0][1]:,}件（{tc[0][1] * 100 / len(wt):.1f}%）</b>です。'
+                 + (f'次いで「{esc(tc[1][0])}」が{tc[1][1]:,}件、「{esc(tc[2][0])}」が{tc[2][1]:,}件です。' if len(tc) >= 3 else '') + '</p>')
+        for t, k in tc:
+            h.append(bar(esc(t), k, tc[0][1]))
+        h.append('<p class="px-note">各事務所のホームページに書かれている内容を、当サイトが確認して数えたものです。1つの事務所が2つ以上の調査を扱う場合は、それぞれに数えています。'
+                 'ホームページのない事務所は含みません。</p>')
     if top10:
         h.append(f'<h3>{pref}で探偵事務所が多い市区町村</h3>')
         h.append(f'<p>{pref}の届出業者がいちばん多いのは<b>{top10[0][0]}の{top10[0][2]}件</b>です。'
@@ -154,6 +192,15 @@ def build(slug):
     faq.append((f'{pref}の探偵事務所が届出をしているか、確かめる方法はありますか？',
                 f'探偵業を営むには、営業所ごとに都道府県公安委員会への届出が必要です。このページの一覧には、{pref}で届出をしている業者だけを載せています。'
                 '事務所から聞いた届出番号や名前を、上の「業者名・住所で絞り込む」に入れると確かめられます。'))
+    if lst:
+        names = "、".join((e.get("dispName") or r["n"]).strip() for r, e in lst[:5])
+        faq.append((f'{pref}で、当サイトに掲載している探偵事務所はありますか？',
+                    f'{pref}では{len(lst)}件の事務所が、調査の内容や料金をみずから記入して掲載しています（{names}' + ('など' if len(lst) > 5 else '') + '）。'
+                    '掲載は無料で、当サイトは探偵事務所から広告費や掲載料を受け取っていません。'))
+    if len(wt) >= 5 and tc:
+        faq.append((f'{pref}の探偵事務所は、どんな調査を扱っていますか？',
+                    f'ホームページで調査の内容を確認できた{pref}の事務所{len(wt):,}件では、「{tc[0][0]}」を扱う事務所がいちばん多く{tc[0][1]:,}件です。'
+                    + (f'「{tc[1][0]}」は{tc[1][1]:,}件、「{tc[2][0]}」は{tc[2][1]:,}件です。' if len(tc) >= 3 else '')))
     if courts:
         seen, lines = [], []
         for r in courts.get("rows", []):
